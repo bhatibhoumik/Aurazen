@@ -1,0 +1,227 @@
+const prompts = [
+  "Main character energy 🎬",
+    "Too rare to care 😎",
+      "Built different 💯",
+        "Silent moves loud results 🔥",
+          "Certified vibe dealer ⚡",
+            "Dangerously attractive 😵‍💫",
+              "Rizz overloaded 😏",
+                "Zero competition 🏆",
+                  "Future billionaire mindset 💸",
+                    "Internet celebrity 🌐"
+                    ]
+
+                    const memes = [
+                      "Drake Meme 😂",
+                        "POV Meme 👀",
+                          "Sigma Meme 🗿",
+                            "Emotional Damage 😭",
+                              "Expectation vs Reality 🤡",
+                                "When teacher says surprise test 💀",
+                                  "Me after one motivational reel 🚀",
+                                    "Low battery panic 🔋",
+                                      "Friend after sigma edits 🗿",
+                                        "NPC Energy 🤖"
+                                        ]
+
+                                        const vibes = [
+                                          "God Level Aura 👑",
+                                            "Elite Aura 🔥",
+                                              "Sigma Energy 🗿",
+                                                "Cool Vibes 😎",
+                                                  "Too Rare To Care 😈",
+                                                    "Built Different 💯",
+                                                      "Dangerously Attractive 😵‍💫",
+                                                        "Main Character 🎬",
+                                                          "Internet Celebrity 🌐",
+                                                            "Rizz King 😏"
+                                                            ]
+
+                                                            document.querySelector("#app").innerHTML = `
+                                                            <div style="
+                                                              background:black;
+                                                                color:white;
+                                                                  min-height:100vh;
+                                                                    padding:30px;
+                                                                      font-family:sans-serif;
+                                                                      ">
+
+                                                                      <h1 style="
+                                                                        text-align:center;
+                                                                          color:cyan;
+                                                                            font-size:55px;
+                                                                            ">
+                                                                              AuraMik 🚀
+                                                                              </h1>
+
+                                                                              <p style="
+                                                                                text-align:center;
+                                                                                  color:gray;
+                                                                                    margin-bottom:40px;
+                                                                                    ">
+                                                                                      AI Prompts • Meme Templates • Rate My Profile
+                                                                                      </p>
+
+                                                                                      <div style="
+                                                                                        display:grid;
+                                                                                          gap:25px;
+                                                                                            max-width:800px;
+                                                                                              margin:auto;
+                                                                                              ">
+
+                                                                                              <div style="
+                                                                                                background:#111;
+                                                                                                  padding:25px;
+                                                                                                    border-radius:25px;
+                                                                                                    ">
+                                                                                                      <h2>🔥 AI Prompt Generator</h2>
+
+                                                                                                        <button id="promptBtn" style="
+                                                                                                            margin-top:15px;
+                                                                                                                padding:14px 22px;
+                                                                                                                    background:cyan;
+                                                                                                                        color:black;
+                                                                                                                            border:none;
+                                                                                                                                border-radius:12px;
+                                                                                                                                    font-weight:bold;
+                                                                                                                                        cursor:pointer;
+                                                                                                                                          ">
+                                                                                                                                              Generate Prompt
+                                                                                                                                                </button>
+
+                                                                                                                                                  <p id="promptText" style="
+                                                                                                                                                      margin-top:20px;
+                                                                                                                                                          font-size:22px;
+                                                                                                                                                              color:white;
+                                                                                                                                                                "></p>
+                                                                                                                                                                </div>
+
+                                                                                                                                                                <div style="
+                                                                                                                                                                  background:#111;
+                                                                                                                                                                    padding:25px;
+                                                                                                                                                                      border-radius:25px;
+                                                                                                                                                                      ">
+                                                                                                                                                                        <h2>😂 Meme Template Generator</h2>
+
+                                                                                                                                                                          <button id="memeBtn" style="
+                                                                                                                                                                              margin-top:15px;
+                                                                                                                                                                                  padding:14px 22px;
+                                                                                                                                                                                      background:orange;
+                                                                                                                                                                                          color:black;
+                                                                                                                                                                                              border:none;
+                                                                                                                                                                                                  border-radius:12px;
+                                                                                                                                                                                                      font-weight:bold;
+                                                                                                                                                                                                          cursor:pointer;
+                                                                                                                                                                                                            ">
+                                                                                                                                                                                                                Show Meme
+                                                                                                                                                                                                                  </button>
+
+                                                                                                                                                                                                                    <p id="memeText" style="
+                                                                                                                                                                                                                        margin-top:20px;
+                                                                                                                                                                                                                            font-size:22px;
+                                                                                                                                                                                                                                color:white;
+                                                                                                                                                                                                                                  "></p>
+                                                                                                                                                                                                                                  </div>
+
+                                                                                                                                                                                                                                  <div style="
+                                                                                                                                                                                                                                    background:#111;
+                                                                                                                                                                                                                                      padding:25px;
+                                                                                                                                                                                                                                        border-radius:25px;
+                                                                                                                                                                                                                                        ">
+                                                                                                                                                                                                                                          <h2>⭐ Rate My Profile</h2>
+
+                                                                                                                                                                                                                                            <input
+                                                                                                                                                                                                                                                id="username"
+                                                                                                                                                                                                                                                    placeholder="Enter username"
+                                                                                                                                                                                                                                                        style="
+                                                                                                                                                                                                                                                              width:100%;
+                                                                                                                                                                                                                                                                    padding:15px;
+                                                                                                                                                                                                                                                                          margin-top:15px;
+                                                                                                                                                                                                                                                                                border:none;
+                                                                                                                                                                                                                                                                                      border-radius:12px;
+                                                                                                                                                                                                                                                                                            font-size:18px;
+                                                                                                                                                                                                                                                                                                "
+                                                                                                                                                                                                                                                                                                  />
+
+                                                                                                                                                                                                                                                                                                    <button id="auraBtn" style="
+                                                                                                                                                                                                                                                                                                        margin-top:15px;
+                                                                                                                                                                                                                                                                                                            padding:14px 22px;
+                                                                                                                                                                                                                                                                                                                background:lime;
+                                                                                                                                                                                                                                                                                                                    color:black;
+                                                                                                                                                                                                                                                                                                                        border:none;
+                                                                                                                                                                                                                                                                                                                            border-radius:12px;
+                                                                                                                                                                                                                                                                                                                                font-weight:bold;
+                                                                                                                                                                                                                                                                                                                                    cursor:pointer;
+                                                                                                                                                                                                                                                                                                                                      ">
+                                                                                                                                                                                                                                                                                                                                          Check Aura
+                                                                                                                                                                                                                                                                                                                                            </button>
+
+                                                                                                                                                                                                                                                                                                                                              <div id="auraText" style="
+                                                                                                                                                                                                                                                                                                                                                  margin-top:25px;
+                                                                                                                                                                                                                                                                                                                                                      text-align:center;
+                                                                                                                                                                                                                                                                                                                                                        "></div>
+                                                                                                                                                                                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                                                                                                                                                                                        <footer style="
+                                                                                                                                                                                                                                                                                                                                                          text-align:center;
+                                                                                                                                                                                                                                                                                                                                                            margin-top:50px;
+                                                                                                                                                                                                                                                                                                                                                              color:gray;
+                                                                                                                                                                                                                                                                                                                                                              ">
+                                                                                                                                                                                                                                                                                                                                                                Made by Bhoumik ⚡
+                                                                                                                                                                                                                                                                                                                                                                </footer>
+
+                                                                                                                                                                                                                                                                                                                                                                </div>
+                                                                                                                                                                                                                                                                                                                                                                `
+
+                                                                                                                                                                                                                                                                                                                                                                document.getElementById("promptBtn").addEventListener("click", () => {
+                                                                                                                                                                                                                                                                                                                                                                  const random =
+                                                                                                                                                                                                                                                                                                                                                                      prompts[Math.floor(Math.random() * prompts.length)]
+
+                                                                                                                                                                                                                                                                                                                                                                        document.getElementById("promptText").innerText =
+                                                                                                                                                                                                                                                                                                                                                                            random
+                                                                                                                                                                                                                                                                                                                                                                            })
+
+                                                                                                                                                                                                                                                                                                                                                                            document.getElementById("memeBtn").addEventListener("click", () => {
+                                                                                                                                                                                                                                                                                                                                                                              const random =
+                                                                                                                                                                                                                                                                                                                                                                                  memes[Math.floor(Math.random() * memes.length)]
+
+                                                                                                                                                                                                                                                                                                                                                                                    document.getElementById("memeText").innerText =
+                                                                                                                                                                                                                                                                                                                                                                                        random
+                                                                                                                                                                                                                                                                                                                                                                                        })
+
+                                                                                                                                                                                                                                                                                                                                                                                        document.getElementById("auraBtn").addEventListener("click", () => {
+                                                                                                                                                                                                                                                                                                                                                                                          const username =
+                                                                                                                                                                                                                                                                                                                                                                                              document.getElementById("username").value
+
+                                                                                                                                                                                                                                                                                                                                                                                                if (!username) {
+                                                                                                                                                                                                                                                                                                                                                                                                    alert("Enter username 😭")
+                                                                                                                                                                                                                                                                                                                                                                                                        return
+                                                                                                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                                                                                                            const vibe =
+                                                                                                                                                                                                                                                                                                                                                                                                                vibes[Math.floor(Math.random() * vibes.length)]
+
+                                                                                                                                                                                                                                                                                                                                                                                                                  const score =
+                                                                                                                                                                                                                                                                                                                                                                                                                      Math.floor(Math.random() * 20) + 80
+
+                                                                                                                                                                                                                                                                                                                                                                                                                        document.getElementById("auraText").innerHTML = `
+                                                                                                                                                                                                                                                                                                                                                                                                                            <h2>@${username}</h2>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                <h1 style="
+                                                                                                                                                                                                                                                                                                                                                                                                                                      color:cyan;
+                                                                                                                                                                                                                                                                                                                                                                                                                                            font-size:60px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  margin:10px 0;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      ">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            ${score}/100
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                </h1>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p style="
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                          color:lime;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                font-size:24px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ${vibe}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              </p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                `
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                })
